@@ -1,0 +1,12 @@
+{
+  "name": "Notea",
+  "short_name": "Notea",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#71856b",
+  "description": "Personal note-taking app",
+  "lang": "fa",
+  "dir": "rtl"
+}
