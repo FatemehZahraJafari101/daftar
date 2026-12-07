@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263d32">
+  <title>Notea | نوشته‌ها</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap');
+:root{--bg:#f7f8f5;--panel:#fff;--ink:#252c26;--muted:#858d83;--line:#e9ece6;--green:#304b39;--green2:#e8eee7;--gold:#a68d5b;--red:#a85c55;--shadow:0 12px 35px rgba(35,50,37,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;font-size:14px}.app-shell{display:flex;min-height:100vh}.sidebar{width:285px;background:#fff;border-left:1px solid var(--line);padding:26px 18px 18px;display:flex;flex-direction:column;flex-shrink:0}.brand-row{display:flex;align-items:center;justify-content:space-between;margin:0 8px 30px}.brand{font-size:29px;font-weight:700;letter-spacing:-1.5px;color:var(--green);text-decoration:none;direction:ltr}.brand span{color:#9eaf96}.new-note-btn,.primary-btn{border:0;background:var(--green);color:white;border-radius:12px;padding:13px 15px;font:inherit;cursor:pointer;box-shadow:0 5px 14px #304b3918}.new-note-btn{width:100%;text-align:right}.new-note-btn span{font-size:19px;margin-left:7px}.side-section{margin-top:30px;min-height:0;overflow:auto}.section-heading{display:flex;justify-content:space-between;align-items:center;color:#818a80;font-size:12px;font-weight:600;padding:0 8px 12px}.tiny-btn,.icon-btn{border:0;background:transparent;color:#667267;cursor:pointer;border-radius:9px}.tiny-btn{font-size:20px}.tree{display:flex;flex-direction:column;gap:3px}.tree-row{display:flex;align-items:center;gap:5px;padding:8px 7px;border-radius:9px;min-height:37px;cursor:pointer;color:#4b554b}.tree-row:hover{background:#f5f7f3}.tree-row.active{background:var(--green2);color:var(--green);font-weight:600}.tree-row .tree-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}.tree-row .tree-icon{width:18px;text-align:center;color:#8b9b84}.tree-row .expand{width:17px;color:#a1a99e;font-size:11px}.tree-row .add-child{opacity:0;border:0;background:transparent;color:#758675;cursor:pointer;font-size:17px}.tree-row:hover .add-child{opacity:1}.tree-children{margin-right:15px;border-right:1px solid #e8ece6;padding-right:6px}.sidebar-bottom{margin-top:auto;padding:17px 7px 3px;border-top:1px solid var(--line);font-size:11px;color:#8a9389;display:flex;gap:8px;align-items:center}.status-dot{width:7px;height:7px;background:#8fa58b;border-radius:50%}.main{flex:1;min-width:0}.topbar{height:74px;padding:0 5.5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#ffffff80}.crumbs{color:#92998f;font-size:12px;flex:1;margin-right:15px}.top-actions{display:flex;gap:8px}.icon-btn{font-size:21px;width:36px;height:36px}.icon-btn:hover,.tiny-btn:hover{background:#f0f3ee}.menu-btn,.mobile-close{display:none}.welcome-view{min-height:calc(100vh - 74px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:35px}.welcome-mark{width:66px;height:66px;border-radius:22px;background:#e8eee7;color:var(--green);display:grid;place-items:center;font-size:30px;font-weight:700;direction:ltr;margin-bottom:25px}.welcome-view h1{font-size:29px;line-height:1.9;font-weight:600;margin:0 0 7px;letter-spacing:-.7px}.welcome-view p{color:#92998f;margin:0 0 27px}.welcome-actions{display:flex;gap:10px}.soft-btn{border:1px solid var(--line);background:#fff;color:#566256;border-radius:11px;padding:12px 16px;font:inherit;cursor:pointer}.soft-btn:hover{background:#f8faf7}.primary-btn{padding:12px 17px}.editor-view{max-width:900px;margin:48px auto;padding:0 42px 45px}.hidden{display:none!important}.editor-toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:32px}.editor-location{color:#8c958a;font-size:12px}.editor-actions{display:flex;align-items:center;gap:8px}.small{padding:7px 12px;font-size:12px}.danger{color:#a76b65}.title-input{width:100%;border:0;outline:0;background:transparent;font:600 30px Vazirmatn,Tahoma,sans-serif;color:var(--ink);padding:0 0 12px}.title-input::placeholder{color:#c3c9c0}.meta-row{display:flex;justify-content:space-between;color:#a0a79e;font-size:11px;border-bottom:1px solid var(--line);padding:0 0 20px}.local-label{color:#82927d}.editor-tools{display:flex;gap:6px;padding:15px 0 10px}.editor-tools button{border:1px solid var(--line);background:white;border-radius:7px;padding:6px 10px;color:#667066;font:inherit;font-size:12px;cursor:pointer}.note-body{min-height:360px;outline:0;line-height:2.2;font-size:15px;color:#414941;padding:14px 0;white-space:normal}.note-body:empty:before{content:attr(data-placeholder);color:#b4bbb2;pointer-events:none}.note-body h2{font-size:20px;color:#344a38}.note-body ul{padding-right:25px}.editor-footer{border-top:1px solid var(--line);padding-top:17px}.tag-area{display:flex;align-items:center;gap:12px}.tag-label{color:#8a9389;font-size:12px}.tag-area input{border:0;outline:0;background:transparent;font:inherit;font-size:12px;min-width:180px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.tag{background:#eef2ec;color:#63745f;border-radius:20px;padding:4px 10px;font-size:11px;cursor:pointer}.search-view{max-width:780px;margin:55px auto;padding:0 30px}.search-view h2{font-size:23px;font-weight:600}.search-input{width:100%;padding:15px;border:1px solid var(--line);border-radius:12px;font:inherit;outline:0;background:white}.search-results{margin-top:18px;display:flex;flex-direction:column;gap:8px}.result{padding:14px;background:white;border:1px solid var(--line);border-radius:11px;cursor:pointer}.result strong{display:block;margin-bottom:4px}.result small{color:#92998f}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#263d32;color:white;padding:10px 17px;border-radius:9px;font-size:12px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
+body.dark{--bg:#1e241f;--panel:#272e28;--ink:#e7ece5;--muted:#a2ada1;--line:#39433a;background:var(--bg);color:var(--ink)}body.dark .sidebar,body.dark .topbar,body.dark .soft-btn,body.dark .editor-tools button,body.dark .result,body.dark .search-input{background:#272e28;color:var(--ink);border-color:var(--line)}body.dark .tree-row{color:#c6d0c4}body.dark .tree-row.active{background:#354638;color:#dce8da}body.dark .note-body{color:#d5ddd3}body.dark .title-input{color:var(--ink)}body.dark .tag{background:#354638;color:#d4e0d1}body.dark .welcome-mark{background:#354638;color:#d4e0d1}
+@media(max-width:720px){.sidebar{position:fixed;z-index:5;right:0;top:0;bottom:0;transform:translateX(105%);transition:.25s;box-shadow:var(--shadow)}.sidebar.open{transform:translateX(0)}.menu-btn,.mobile-close{display:inline-grid;place-items:center}.topbar{height:62px;padding:0 17px}.crumbs{margin-right:8px}.welcome-view{min-height:calc(100vh - 62px);padding:25px}.welcome-view h1{font-size:24px}.editor-view{margin:28px auto;padding:0 20px 35px}.title-input{font-size:25px}.editor-toolbar{margin-bottom:25px}.editor-tools{flex-wrap:wrap}.search-view{margin:35px auto;padding:0 20px}}
+
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-row">
+        <a class="brand" href="#" aria-label="خانه">notea<span>.</span></a>
+        <button class="icon-btn mobile-close" id="closeSidebar" title="بستن">×</button>
+      </div>
+      <button class="new-note-btn" id="newNoteBtn"><span>＋</span> یادداشت جدید</button>
+      <div class="side-section">
+        <div class="section-heading">
+          <span>دفترهای من</span>
+          <button class="tiny-btn" id="addNotebookBtn" title="دفتر جدید">＋</button>
+        </div>
+        <div id="tree" class="tree"></div>
+      </div>
+      <div class="sidebar-bottom">
+        <span class="status-dot"></span>
+        <span id="saveStatus">ذخیره روی همین دستگاه</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="openSidebar" title="منو">☰</button>
+        <div class="crumbs" id="breadcrumbs">دفترهای من</div>
+        <div class="top-actions">
+          <button class="icon-btn" id="searchBtn" title="جست‌وجو">⌕</button>
+          <button class="icon-btn" id="themeBtn" title="تغییر حالت">◐</button>
+        </div>
+      </header>
+
+      <section class="welcome-view" id="welcomeView">
+        <div class="welcome-mark">n.</div>
+        <h1>جایی برای فکرهایی که<br>نباید فراموش شوند.</h1>
+        <p>یک دفتر انتخاب کن یا اولین یادداشتت را بساز.</p>
+        <div class="welcome-actions">
+          <button class="primary-btn" id="welcomeNewNote">＋ یادداشت جدید</button>
+          <button class="soft-btn" id="welcomeNewNotebook">ساخت دفتر</button>
+        </div>
+      </section>
+
+      <section class="editor-view hidden" id="editorView">
+        <div class="editor-toolbar">
+          <div class="editor-location" id="editorLocation">یادداشت</div>
+          <div class="editor-actions">
+            <button class="soft-btn small" id="addChildBtn">＋ زیرمجموعه</button>
+            <button class="icon-btn danger" id="deleteNodeBtn" title="حذف">⌫</button>
+          </div>
+        </div>
+        <input id="noteTitle" class="title-input" placeholder="عنوان یادداشت..." maxlength="160">
+        <div class="meta-row">
+          <span id="updatedAt">یادداشت تازه</span>
+          <span class="local-label">ذخیره محلی</span>
+        </div>
+        <div class="editor-tools">
+          <button data-command="bold" title="ضخیم">B</button>
+          <button data-command="italic" title="مورب"><i>I</i></button>
+          <button data-command="insertUnorderedList" title="فهرست">• فهرست</button>
+          <button data-command="formatBlock" data-value="h2" title="تیتر">تیتر</button>
+          <button data-command="removeFormat" title="پاک‌کردن قالب">پاک‌کردن قالب</button>
+        </div>
+        <div id="noteBody" class="note-body" contenteditable="true" spellcheck="true" data-placeholder="از اینجا شروع به نوشتن کن..."></div>
+        <div class="editor-footer">
+          <div class="tag-area">
+            <span class="tag-label">برچسب‌ها</span>
+            <input id="tagInput" placeholder="برچسب را بنویس و Enter بزن">
+          </div>
+          <div id="tags" class="tags"></div>
+        </div>
+      </section>
+
+      <section class="search-view hidden" id="searchView">
+        <h2>جست‌وجو</h2>
+        <input id="searchInput" class="search-input" placeholder="عنوان یا متن یادداشت را جست‌وجو کن...">
+        <div id="searchResults" class="search-results"></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script>
+const $ = id => document.getElementById(id);
+const DB_NAME = "notea-local", STORE = "nodes";
+let db, nodes = [], selectedId = null, activeTags = [], saveTimer;
+
+function uid(){return "n_"+Math.random().toString(36).slice(2,10)}
+function openDB(){
+  return new Promise((resolve,reject)=>{
+    const req=indexedDB.open(DB_NAME,1);
+    req.onupgradeneeded=()=>{const d=req.result;if(!d.objectStoreNames.contains(STORE))d.createObjectStore(STORE,{keyPath:"id"})};
+    req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+  });
+}
+async function load(){
+  db=await openDB();
+  nodes=await new Promise((resolve,reject)=>{const r=db.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>resolve(r.result||[]);r.onerror=()=>reject(r.error)});
+  if(!nodes.length){
+    const a={id:uid(),parentId:null,type:"notebook",title:"ایده‌ها",body:"",tags:[],created:Date.now(),updated:Date.now()};
+    const b={id:uid(),parentId:a.id,type:"folder",title:"ایده‌های نوشتن",body:"",tags:[],created:Date.now(),updated:Date.now()};
+    const c={id:uid(),parentId:b.id,type:"note",title:"اولین یادداشت من",body:"<p>به Notea خوش آمدی. اینجا می‌توانی فکرهایت را آزادانه ثبت کنی.</p>",tags:["شروع"],created:Date.now(),updated:Date.now()};
+    nodes=[a,b,c];await persistAll();
+  }
+  renderTree();
+}
+function persist(node){
+  return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,"readwrite");tx.objectStore(STORE).put(node);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)});
+}
+async function persistAll(){for(const n of nodes) await persist(n)}
+function children(parentId){return nodes.filter(n=>n.parentId===parentId).sort((a,b)=>a.created-b.created)}
+function getNode(id){return nodes.find(n=>n.id===id)}
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderTree(){
+  const root=$("tree");root.innerHTML="";
+  children(null).forEach(n=>root.appendChild(makeTreeItem(n,0)));
+}
+function makeTreeItem(n,depth){
+  const wrap=document.createElement("div");
+  const row=document.createElement("div");row.className="tree-row"+(selectedId===n.id?" active":"");
+  const kids=children(n.id), expandable=kids.length>0;
+  const arrow=document.createElement("span");arrow.className="expand";arrow.textContent=expandable?"⌄":"";
+  const ico=document.createElement("span");ico.className="tree-icon";ico.textContent=n.type==="notebook"?"▤":n.type==="folder"?"▱":"▧";
+  const label=document.createElement("span");label.className="tree-label";label.textContent=n.title||"بدون عنوان";
+  const add=document.createElement("button");add.className="add-child";add.textContent="+";add.title="افزودن زیرمجموعه";
+  add.onclick=e=>{e.stopPropagation();createNode(n.id)};
+  row.append(arrow,ico,label,add);row.onclick=()=>selectNode(n.id);wrap.appendChild(row);
+  if(expandable){const childBox=document.createElement("div");childBox.className="tree-children";kids.forEach(k=>childBox.appendChild(makeTreeItem(k,depth+1)));wrap.appendChild(childBox)}
+  return wrap;
+}
+function selectNode(id){
+  const n=getNode(id);if(!n)return;selectedId=id;
+  $("welcomeView").classList.add("hidden");$("searchView").classList.add("hidden");$("editorView").classList.remove("hidden");
+  $("noteTitle").value=n.title||"";$("noteBody").innerHTML=n.body||"";activeTags=[...(n.tags||[])];renderTags();
+  $("editorLocation").textContent=pathFor(n);$("breadcrumbs").textContent=pathFor(n);$("updatedAt").textContent="آخرین ویرایش: "+new Date(n.updated).toLocaleString("fa-IR");
+  $("addChildBtn").textContent=n.type==="note"?"＋ زیرصفحه":"＋ زیرمجموعه";
+  renderTree();closeMobile();
+}
+function pathFor(n){let a=[n.title||"بدون عنوان"],p=getNode(n.parentId);while(p){a.unshift(p.title);p=getNode(p.parentId)}return a.join(" / ")}
+function createNode(parentId,type){
+  const parent=getNode(parentId);
+  let t=type||(parent?.type==="notebook"||parent?.type==="folder"?"folder":"note");
+  if(parent?.type==="note")t="note";
+  const n={id:uid(),parentId:parentId||null,type:t,title:t==="note"?"یادداشت جدید":t==="folder"?"بخش جدید":"دفتر جدید",body:"",tags:[],created:Date.now(),updated:Date.now()};
+  nodes.push(n);persist(n).then(()=>{renderTree();selectNode(n.id);$("noteTitle").focus();$("noteTitle").select()});
+}
+function createNotebook(){createNode(null,"notebook")}
+function scheduleSave(){
+  clearTimeout(saveTimer);$("saveStatus").textContent="در حال ذخیره...";
+  saveTimer=setTimeout(async()=>{
+    const n=getNode(selectedId);if(!n)return;
+    n.title=$("noteTitle").value.trim()||"بدون عنوان";n.body=$("noteBody").innerHTML;n.tags=[...activeTags];n.updated=Date.now();
+    await persist(n);$("saveStatus").textContent="ذخیره روی همین دستگاه";$("updatedAt").textContent="آخرین ویرایش: "+new Date(n.updated).toLocaleString("fa-IR");
+    $("editorLocation").textContent=pathFor(n);$("breadcrumbs").textContent=pathFor(n);renderTree();
+  },350);
+}
+function renderTags(){$("tags").innerHTML="";activeTags.forEach((t,i)=>{const el=document.createElement("span");el.className="tag";el.textContent=t+" ×";el.onclick=()=>{activeTags.splice(i,1);renderTags();scheduleSave()};$("tags").appendChild(el)})}
+function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1800)}
+function deleteSelected(){
+  const n=getNode(selectedId);if(!n)return;if(!confirm("این مورد و تمام زیرمجموعه‌هایش حذف شوند؟"))return;
+  const remove=[n.id];for(let i=0;i<remove.length;i++)children(remove[i]).forEach(c=>remove.push(c.id));
+  nodes=nodes.filter(x=>!remove.includes(x.id));
+  const tx=db.transaction(STORE,"readwrite");remove.forEach(id=>tx.objectStore(STORE).delete(id));
+  selectedId=null;$("editorView").classList.add("hidden");$("welcomeView").classList.remove("hidden");$("breadcrumbs").textContent="دفترهای من";renderTree();toast("حذف شد");
+}
+function showSearch(){$("welcomeView").classList.add("hidden");$("editorView").classList.add("hidden");$("searchView").classList.remove("hidden");$("searchInput").focus()}
+function doSearch(q){
+  const results=nodes.filter(n=>(n.title+" "+(n.body||"").replace(/<[^>]*>/g,"")+" "+(n.tags||[]).join(" ")).toLowerCase().includes(q.toLowerCase()));
+  $("searchResults").innerHTML="";results.forEach(n=>{const el=document.createElement("div");el.className="result";el.innerHTML=`<strong>${esc(n.title)}</strong><small>${esc(pathFor(n))}</small>`;el.onclick=()=>selectNode(n.id);$("searchResults").appendChild(el)});
+}
+function closeMobile(){$("sidebar").classList.remove("open")}
+$("addNotebookBtn").onclick=createNotebook;$("welcomeNewNotebook").onclick=createNotebook;
+$("newNoteBtn").onclick=()=>createNode(selectedId||null,"note");$("welcomeNewNote").onclick=()=>createNode(null,"note");
+$("addChildBtn").onclick=()=>{if(selectedId)createNode(selectedId)};
+$("deleteNodeBtn").onclick=deleteSelected;
+$("noteTitle").addEventListener("input",scheduleSave);$("noteBody").addEventListener("input",scheduleSave);
+$("tagInput").addEventListener("keydown",e=>{if(e.key==="Enter"){const v=e.target.value.trim();if(v&&!activeTags.includes(v)){activeTags.push(v);renderTags();scheduleSave()}e.target.value=""}});
+document.querySelectorAll(".editor-tools button").forEach(b=>b.onclick=()=>{const c=b.dataset.command;if(c==="formatBlock")document.execCommand(c,false,b.dataset.value);else document.execCommand(c,false,null);$("noteBody").focus();scheduleSave()});
+$("searchBtn").onclick=showSearch;$("searchInput").addEventListener("input",e=>doSearch(e.target.value));
+$("themeBtn").onclick=()=>document.body.classList.toggle("dark");
+$("openSidebar").onclick=()=>$("sidebar").classList.add("open");$("closeSidebar").onclick=closeMobile;
+document.addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="s"){e.preventDefault();scheduleSave();toast("ذخیره شد")}if(e.key==="Escape")closeMobile()});
+load().catch(err=>{console.error(err);toast("خطا در باز کردن فضای ذخیره‌سازی")});
+if("serviceWorker" in navigator && location.protocol!=="file:")window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+
+  </script>
+</body>
+</html>
